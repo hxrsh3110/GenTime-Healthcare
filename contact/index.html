@@ -136,8 +136,7 @@
   </section>
   <section class="lg:col-span-3" aria-labelledby="form-h">
     <h2 id="form-h" class="text-xl font-extrabold">Send an inquiry</h2>
-    <form id="inquiry-form" class="mt-4 space-y-5" action="mailto:gentimehealthcare@gmail.com" method="post" enctype="text/plain" novalidate>
-      <div class="hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+    <form id="inquiry-form" class="mt-4 space-y-5" novalidate>
       <div><label class="block text-sm font-semibold text-navy" for="f-name">Name</label><input class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-3 text-base text-navy focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40" id="f-name" name="name" type="text" autocomplete="name" required></div>
       <div class="grid gap-5 sm:grid-cols-2">
         <div><label class="block text-sm font-semibold text-navy" for="f-role">Role</label><select class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-3 text-base text-navy focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40" id="f-role" name="role" required><option value="">Select your role</option><option value="Doctor">Doctor</option><option value="Retail Chemist">Retail Chemist</option><option value="Pharma Distributor">Pharma Distributor</option><option value="Medical Representative">Medical Representative</option></select></div>
@@ -149,8 +148,9 @@
       </div>
       <div><label class="block text-sm font-semibold text-navy" for="f-msg">Message</label><textarea class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-3 text-base text-navy focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40" id="f-msg" name="message" rows="5"></textarea></div>
       <p id="form-status" class="hidden rounded-md px-4 py-3 text-sm font-semibold" role="status"></p>
-      <button type="submit" class="w-full rounded-md bg-brand px-6 py-3 text-base font-semibold text-white hover:bg-navy sm:w-auto">Send inquiry</button>
-      <p class="text-sm text-slate-600">Without a form service connected, this opens your email app with the details filled in. Please do not send patient health details through this form.</p>
+      <button type="submit" class="w-full rounded-md bg-brand px-6 py-3 text-base font-semibold text-white hover:bg-navy sm:w-auto">Send on WhatsApp</button>
+      <p class="text-sm text-slate-600">This opens WhatsApp with your details filled in. Press send in WhatsApp to complete the inquiry. Please do not share patient health details.</p>
+      <noscript><p class="rounded-md bg-slate-50 p-3 text-sm font-semibold text-navy">This form needs JavaScript. Please <a class="text-brand underline" href="https://wa.me/919272165726">message us on WhatsApp</a> or call <a class="text-brand underline" href="tel:+919272165726">+91 92721 65726</a>.</p></noscript>
     </form>
   </section>
 </div>
